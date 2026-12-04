@@ -16,6 +16,26 @@
 
 GitHub no acepta archivos de más de 100 MB. Videos y grabaciones van en Drive; aquí se deja solo el enlace.
 
+## Nombres de archivos
+
+- Cada documento lleva el código de su categoría y el número que sigue: `22.03-tema.md`.
+- Sin espacios ni tildes en los nombres: `22.03-configurar-claude.md`.
+- Cada `.md` abre con este bloque:
+
+```yaml
+---
+titulo: 'Igual al título del documento'
+tipo: guia          # guia | indice | registro | charla | recurso
+estado: vigente     # vigente | borrador | superado
+actualizado: AAAA-MM-DD
+resumen: 'Qué dice el documento, en una o dos frases.'
+---
+```
+
+- Lo viejo no se borra: se cambia a `estado: superado` y se enlaza lo nuevo.
+
+Si no sabes qué número poner, no importa: quien revisa el aporte lo asigna.
+
 ## Cómo subir algo
 
 1. **Sin saber Git:** abre un *issue* con el formulario "Compartir un recurso". Alguien lo agrega.

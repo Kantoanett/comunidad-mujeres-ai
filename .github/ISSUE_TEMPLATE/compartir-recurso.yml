@@ -19,7 +19,7 @@ body:
     id: tipo
     attributes:
       label: Tipo
-      options: [Guía, Herramienta, Prompt o skill, Curso, Artículo, Material de charla, Otro]
+      options: ["21 Ruta", "22 Guía", "31 Herramienta", "32 Skill o prompt", "41 Material de charla", "Otro"]
     validations:
       required: true
   - type: textarea

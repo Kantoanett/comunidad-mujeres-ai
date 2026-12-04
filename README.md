@@ -2,14 +2,16 @@
 
 Material compartido de una comunidad de mujeres que aprenden y construyen con IA (Claude y otras herramientas).
 
-Aquí se guarda lo que se comparte en el grupo y en las charlas, para que no se pierda en el chat.
+Empieza por [11.01 Bienvenida](10-19-empezar-aqui/11-bienvenida/11.01-bienvenida.md).
 
-## Qué hay
+## Índice
 
-| Carpeta | Contenido |
+| Área | Categoría |
 |---|---|
-| [`recursos/`](recursos/) | Guías, herramientas, enlaces útiles |
-| [`charlas/`](charlas/) | Una carpeta por charla: resumen, materiales y grabación (enlace) |
+| **10-19 Empezar aquí** | [11 Bienvenida](10-19-empezar-aqui/11-bienvenida/) · [12 Acuerdos](10-19-empezar-aqui/12-acuerdos/) |
+| **20-29 Aprender** | [21 Rutas](20-29-aprender/21-rutas/) · [22 Guías](20-29-aprender/22-guias/) |
+| **30-39 Construir** | [31 Herramientas](30-39-construir/31-herramientas/) · [32 Skills y prompts](30-39-construir/32-skills-y-prompts/) |
+| **40-49 Charlas** | [41 Charlas 2026](40-49-charlas/41-charlas-2026/) |
 
 ## Cómo aportar
 
