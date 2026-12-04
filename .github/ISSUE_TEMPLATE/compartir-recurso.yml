@@ -1,0 +1,37 @@
+name: Compartir un recurso
+description: Propón una guía, herramienta o material para el repositorio
+title: "[Recurso] "
+labels: [recurso]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del recurso
+    validations:
+      required: true
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Guía, Herramienta, Prompt o skill, Curso, Artículo, Material de charla, Otro]
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué sirve?
+    validations:
+      required: true
+  - type: checkboxes
+    id: datos
+    attributes:
+      label: Datos personales
+      options:
+        - label: Confirmo que no incluye conversaciones, nombres, teléfonos ni datos personales.
+          required: true
