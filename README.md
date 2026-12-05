@@ -12,6 +12,7 @@ Empieza por [11.01 Bienvenida](10-19-empezar-aqui/11-bienvenida/11.01-bienvenida
 | **20-29 Aprender** | [21 Rutas](20-29-aprender/21-rutas/) · [22 Guías](20-29-aprender/22-guias/) |
 | **30-39 Construir** | [31 Herramientas](30-39-construir/31-herramientas/) · [32 Skills y prompts](30-39-construir/32-skills-y-prompts/) |
 | **40-49 Charlas** | [41 Charlas 2026](40-49-charlas/41-charlas-2026/) |
+| **50-59 Comunidad** | [51 Resúmenes semanales](50-59-comunidad/51-resumenes-semanales/) |
 
 ## Cómo aportar
 
