@@ -42,3 +42,15 @@ Si no sabes qué número poner, no importa: quien revisa el aporte lo asigna.
 2. **Sabiendo Git:** haz un *fork*, agrega el archivo en la carpeta que corresponde y abre un *pull request*.
 
 Todo cambio pasa por revisión antes de entrar.
+
+## Revisión automática
+
+Cada *pull request* pasa por una revisión automática ("Revisar aportes") que no deja entrar:
+
+- teléfonos, correos, contraseñas, claves o tokens;
+- un `.md` sin el bloque de datos del inicio, o con valores que no son los de arriba;
+- dos documentos con el mismo código (`22.01`);
+- enlaces internos a archivos que no existen.
+
+Los enlaces externos que no abren salen como aviso, sin frenar el aporte. Los nombres de personas no
+los puede revisar una máquina: los revisa quien aprueba.
