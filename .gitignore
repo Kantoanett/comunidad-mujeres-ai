@@ -1,0 +1,4 @@
+# Agent instructions are private (they describe internal tooling) and live outside this public repo.
+AGENTS.md
+CLAUDE.md
+.claude/
