@@ -4,7 +4,8 @@
 Errors (fail the check):
   - phone numbers, emails or secrets (API keys, tokens, private keys) in any text file;
   - a .md without its frontmatter (titulo, tipo, estado, actualizado, resumen) or with invalid values;
-  - two documents with the same Johnny.Decimal code (e.g. two "22.01-...");
+  - two documents with the same Johnny.Decimal code (e.g. two "22.01-..."); docs with
+    estado: superado are left out, so an old URL can keep a page that links to the new one;
   - relative links that point to a file that does not exist.
 Warnings (shown in the run, do not fail): external links that do not open, the same external link in
 two documents.
@@ -159,7 +160,8 @@ def main():
             r = rel(path)
             if not r.startswith(NO_FRONTMATTER_DIRS) and r not in NO_FRONTMATTER:
                 m = JD_CODE.match(path.name)
-                if m:
+                # A superseded doc may keep its old code (e.g. a "this guide moved" page at the old URL).
+                if m and (frontmatter(text) or {}).get("estado") != "superado":
                     codes.setdefault(m.group(1), []).append(r)
                 for n, line in enumerate(text.splitlines(), 1):
                     for url in URL.findall(line):
